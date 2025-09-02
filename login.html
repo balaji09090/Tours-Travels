@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Jadhav Tours & Travels</title>
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-box">
+      <h1>Jadhav Tours & Travels</h1>
+      <p class="tagline">Safe Journey with Us</p>
+        <div class="input-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" title="Please fill username">
+        </div>
+
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" title="Please Enter Your Password">
+        </div>
+
+        <button class="login-btn">Login</button>
+      </form>
+
+      <p class="extra">Don't have an account? <a href="signup.html">Sign up</a></p>
+    </div>
+  </div>
+</body>
+<style>
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0A1F44, #122C60);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 600px;
+}
+
+/* Center login box */
+.login-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+.login-box {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #C8A165;
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(200, 161, 101, 0.4);
+}
+
+/* Title */
+.login-box h1 {
+  font-size: 22px;
+  color: #C8A165;
+  margin-bottom: 5px;
+}
+
+.tagline {
+  color: #fff;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.input-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  font-size: 14px;
+  color: #C8A165;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #C8A165;
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #fff;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #C8A165;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #b5894e;
+}
+
+/* Extra links */
+.extra {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #fff;
+}
+
+.extra a {
+  color: #C8A165;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.extra a:hover {
+  text-decoration: underline;
+}
+</style>
+</html>

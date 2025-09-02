@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popular Packages</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0A1A2F; /* Deep Blue */
+      color: #fff;
+    }
+
+    h2 {
+      text-align: center;
+      color: #C8A165; /* Gold */
+      margin: 40px 0 20px;
+      font-size: 26px;
+    }
+
+    .packages {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 0 40px 40px;
+    }
+
+    .package-card {
+      background: #12263F;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.4);
+      transition: transform 0.3s;
+    }
+
+    .package-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .package-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .package-content {
+      padding: 15px;
+    }
+
+    .package-content h3 {
+      color: #C8A165;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .package-content p {
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 8px 16px;
+      background: #C8A165;
+      color: #0A1A2F;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #b58c50;
+    }
+  </style>
+</head>
+<body>
+  <div>
+  <div>
+  <h2>Popular Domestic Packages</h2>
+  <div class="packages">
+    <div class="package-card">
+      <img src="southindia.jpg" alt="South India">
+      <div class="package-content">
+        <h3>South India Tour</h3>
+        <p>5 Nights | Includes Flights & Hotels</p>
+        <a href="#" class="btn">View Package</a>
+      </div>
+    </div>
+    <div class="package-card">
+      <img src="rajasthan.jpg" alt="Rajasthan">
+      <div class="package-content">
+        <h3>Rajasthan Heritage</h3>
+        <p>6 Nights | Desert Safari & Forts</p>
+        <a href="#" class="btn">View Package</a>
+      </div>
+    </div>
+  </div>
+
+  <h2>Popular International Packages</h2>
+  <div class="packages">
+    <div class="package-card">
+      <img src="thailand.jpg" alt="Thailand">
+      <div class="package-content">
+        <h3>Thailand Getaway</h3>
+        <p>4 Nights | Beaches & Nightlife</p>
+        <a href="#" class="btn">View Package</a>
+      </div>
+    </div>
+    <div class="package-card">
+      <img src="dubai.jpg" alt="Dubai">
+      <div class="package-content">
+        <h3>Dubai Luxury Tour</h3>
+        <p>5 Nights | Desert Safari & Burj Khalifa</p>
+        <a href="#" class="btn">View Package</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

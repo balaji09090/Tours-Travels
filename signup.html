@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | Jadhav Tours & Travels</title>
+</head>
+<body>
+  <div class="signup-container">
+    <div class="signup-box">
+      <h1>Jadhav Tours & Travels</h1>
+      <p class="tagline">Safe Journey with Us</p>
+      
+      <form action="#" method="post">
+        <div class="input-group">
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" name="fullname" required>
+        </div>
+
+        <div class="input-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="input-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" required>
+        </div>
+
+        <div class="input-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" required>
+        </div>
+
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required>
+        </div>
+
+        <div class="input-group">
+          <label for="confirm-password">Confirm Password</label>
+          <input type="password" id="confirm-password" name="confirm-password" required>
+        </div>
+
+        <button type="submit" class="signup-btn">Sign Up</button>
+      </form>
+
+      <p class="extra">Already have an account? <a href="login.html">Login</a></p>
+    </div>
+  </div>
+</body>
+<style>
+    /* Background with gradient */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0A1F44, #122C60);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.signup-container {
+  width: 100%;
+  max-width: 450px;
+  padding: 20px;
+}
+
+.signup-box {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #C8A165;
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(200, 161, 101, 0.4);
+}
+
+/* Title */
+.signup-box h1 {
+  font-size: 22px;
+  color: #C8A165;
+  margin-bottom: 5px;
+}
+
+.tagline {
+  color: #fff;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.input-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  font-size: 14px;
+  color: #C8A165;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #C8A165;
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #fff;
+}
+
+/* Button */
+.signup-btn {
+  width: 100%;
+  padding: 12px;
+  background: #C8A165;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: #b5894e;
+}
+
+/* Extra */
+.extra {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #fff;
+}
+
+.extra a {
+  color: #C8A165;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.extra a:hover {
+  text-decoration: underline;
+}
+</style>
+</html>
